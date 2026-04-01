@@ -1,0 +1,11 @@
+NAME="nytrixOS April"
+VERSION="April (1)"
+RELEASE_TYPE=stable
+ID=nytrix
+ID_LIKE=arch
+VERSION_ID=1
+VERSION_CODENAME="April"
+PRETTY_NAME="nytrixOS April"
+ANSI_COLOR="0;38;2;60;110;180"
+LOGO=archlinux-logo
+
